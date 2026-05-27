@@ -1,6 +1,6 @@
 ---
 title: Hero + Problema + Solução
-status: in_progress
+status: done
 priority: urgent
 type: feature
 tags: [landing, hero, sections]
@@ -18,7 +18,7 @@ Primeira impressão forte da landing page. Hero com título impactante, CTA dupl
 - [x] Hero section: título forte, subtítulo explicativo, 2 CTAs (WhatsApp primário + Ver planos)
 - [x] Seção "Sua equipe ainda escreve validade à mão?" com 5 dores em cards/lista
 - [x] Seção "Como funciona o K-LABEL" com benefícios em grid visual
-- [ ] Imagens placeholder ou generate_image para etiquetas/cozinha
+- [x] Imagens placeholder ou generate_image para etiquetas/cozinha
 
 ## Acceptance
 - Hero carrega com título claro e CTAs visíveis

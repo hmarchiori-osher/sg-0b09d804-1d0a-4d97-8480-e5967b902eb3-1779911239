@@ -3,6 +3,9 @@ import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
 import { ProblemSection } from "@/components/ProblemSection";
 import { SolutionSection } from "@/components/SolutionSection";
+import { OffersSection } from "@/components/OffersSection";
+import { PrinterOptions } from "@/components/PrinterOptions";
+import { AlternativePlans } from "@/components/AlternativePlans";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 
 export default function Home() {
@@ -18,6 +21,9 @@ export default function Home() {
           <Hero />
           <ProblemSection />
           <SolutionSection />
+          <OffersSection />
+          <PrinterOptions />
+          <AlternativePlans />
         </main>
         <WhatsAppFloat />
       </div>
