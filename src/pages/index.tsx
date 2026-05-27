@@ -1,12 +1,26 @@
-import React from 'react'
+import { SEO } from "@/components/SEO";
+import { Header } from "@/components/Header";
+import { Hero } from "@/components/Hero";
+import { ProblemSection } from "@/components/ProblemSection";
+import { SolutionSection } from "@/components/SolutionSection";
+import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-background flex items-center justify-center">
-      <div className="text-center space-y-4">
-        <h1 className="text-4xl font-bold text-foreground">Hello World</h1>
-        <p className="text-lg text-muted-foreground">This is going to be your softgen app, start by describing your project.</p>
+    <>
+      <SEO 
+        title="OSHER K-LABEL - Etiquetas de Validade com Sistema Incluso"
+        description="Compre etiquetas OSHER e ganhe acesso ao K-LABEL. Sistema de impressão com QR Code, controle de validade e rastreabilidade completa para sua operação."
+      />
+      <div className="min-h-screen flex flex-col">
+        <Header />
+        <main className="flex-1">
+          <Hero />
+          <ProblemSection />
+          <SolutionSection />
+        </main>
+        <WhatsAppFloat />
       </div>
-    </main>
-  )
+    </>
+  );
 }
