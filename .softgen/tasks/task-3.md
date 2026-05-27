@@ -1,26 +1,26 @@
 ---
 title: Onboarding + Comparação + CTA Final + Footer
-status: todo
+status: done
 priority: medium
 type: feature
-tags: [landing, sections, footer]
+tags: [landing, services, footer]
 created_by: agent
 created_at: 2026-05-27T05:38:21Z
 position: 2
 ---
 
 ## Notes
-Seções finais: onboarding/treinamento, homologação de impressora, tabela comparativa manual vs K-LABEL, CTA final forte, footer com contato e WhatsApp flutuante.
+Seções de serviço (onboarding + homologação), tabela comparativa manual vs sistema, CTA final forte, footer completo.
 
 ## Checklist
-- [ ] Seção "Precisa de ajuda para começar?" com detalhes onboarding remoto/presencial
-- [ ] Seção "Tem outro modelo de impressora?" com processo homologação
-- [ ] Tabela comparativa: manual vs K-LABEL (7-8 linhas de comparação)
-- [ ] CTA final: "Quer parar de escrever validade à mão?" + botão WhatsApp grande
-- [ ] Footer com logo, contato, links úteis
-- [ ] Botão WhatsApp flutuante fixo no canto inferior direito
+- [x] Seção "Precisa de ajuda?" com onboarding R$ 270 (4 cards de features)
+- [x] Seção "Tem outro modelo?" com homologação R$ 299 (4 steps)
+- [x] Tabela comparativa: etiqueta manual vs K-LABEL (8 critérios)
+- [x] CTA final: "Quer parar de escrever à mão?" com WhatsApp destacado
+- [x] Footer: links, contato, copyright
 
 ## Acceptance
-- Tabela comparativa facilita decisão visual
+- Todas as seções navegáveis e legíveis
+- Tabela comparativa clara (desktop + mobile)
 - CTA final impactante e visível
 - WhatsApp flutuante sempre acessível em scroll

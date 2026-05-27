@@ -6,6 +6,11 @@ import { SolutionSection } from "@/components/SolutionSection";
 import { OffersSection } from "@/components/OffersSection";
 import { PrinterOptions } from "@/components/PrinterOptions";
 import { AlternativePlans } from "@/components/AlternativePlans";
+import { OnboardingSection } from "@/components/OnboardingSection";
+import { HomologationSection } from "@/components/HomologationSection";
+import { ComparisonSection } from "@/components/ComparisonSection";
+import { FinalCTA } from "@/components/FinalCTA";
+import { Footer } from "@/components/Footer";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 
 export default function Home() {
@@ -24,7 +29,12 @@ export default function Home() {
           <OffersSection />
           <PrinterOptions />
           <AlternativePlans />
+          <OnboardingSection />
+          <HomologationSection />
+          <ComparisonSection />
+          <FinalCTA />
         </main>
+        <Footer />
         <WhatsAppFloat />
       </div>
     </>
